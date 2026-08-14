@@ -1,0 +1,6 @@
+{
+  "name": "Campus Market",
+  "description": "AI-powered campus textbook marketplace connecting students with the books they need.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
